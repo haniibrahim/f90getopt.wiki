@@ -1,4 +1,4 @@
-In your project make use of *f90getopt* by adding `use f90getopt` in the head of your Fortran main file. Then decide if you want to use long options as "--alpha" or just short options as "-a" or both.
+In your project make use of *f90getopt* by adding `use f90getopt` in the head of your Fortran main file. Then decide if you want to use long options as "--alpha" (GNU style) or just short options as "-a" (POSIX style) or both.
 
 ## Content
 
@@ -6,7 +6,7 @@ In your project make use of *f90getopt* by adding `use f90getopt` in the head of
 * [Long options](#Long-options)
 * [Further information](#Further-information)
 
-## Just short options
+## Just short options 
 
 Your development tree for a short option program is just:
 
