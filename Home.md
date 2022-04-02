@@ -4,14 +4,14 @@
 
 It is leaned on getopt()- and getopt_long() functions of C but there are differences (refer README.md for details). The `f90getopt.F90` file can just be added to existing sources and deployed with them without dealing with dependencies. You can "learn" f90getopt in minutes and therefore it is even suitable for very small projects or "throw-away-code".
 
-**A little bit history:** 
+**A little bit history** 
 
-I used for parsing GNU/POSIX-style CLI options in Fortran the [SNG](http://dust.ess.uci.edu/f/) library of the University of California before. It is compatible with even some non-standard Fortran 90 compiler CLI extentions. But after some gfortran upgrades it does not compile SNG anymore. I could not find the problem fast enough so I was looking for an alternative. I was looking for an easy to learn library for modern Fortran without spending lots of time for learning its usage. 
+I used for parsing GNU/POSIX-style CLI options in Fortran the [SNG](http://dust.ess.uci.edu/f/) library of the University of California before. It is compatible with even some non-standard Fortran 90 compiler CLI extentions. But after some gfortran upgrades it did not compile SNG anymore. I could not find the problem fast enough so I was looking for an alternative. I looked for an easy to learn library for modern Fortran without spending lots of time for learning its usage. 
 
-I found the tiny and nice *f90getopt* module from Mark Gates, licensed under GPL 2.0. It had not all features I wanted but almost all of them and some less other minor issues. I added the missing functions fixed the issues and here we are. I have to give credit to Mark Gates for his great work (Unfortunately his homepage is down for years). As I looked a little bit later, after I finished version 1.0.0 of _f90getopt_,  SNG was updated and compatible with the latest gfortran compiler again. But lately I had some trouble to open the SNG-webpage. SNG is still in use of [sampleSTAT](https://github.com/haniibrahim/sampleSTAT).
+I found the tiny and nice *f90getopt* module from Mark Gates, licensed under GPL 2.0. It had not all features I wanted but almost all of them and some less other minor issues. I added the missing functions fixed the issues and here we are. I have to give credit to Mark Gates for his great work (Unfortunately his homepage is down for years). As I looked a little bit later, after I finished version 1.0.0 of _f90getopt_,  SNG was updated and compatible with the latest gfortran compiler again. But lately I had some trouble to open the SNG-webpage. SNG is still in use in [sampleSTAT](https://github.com/haniibrahim/sampleSTAT) 1.2.0.
 
 **Get started**
 
-Enough history. To get started I recommended the wiki-pages [Get started](https://github.com/haniibrahim/f90getopt/wiki/Get-Started) or if you in a hurry just refer the full working and documented  [sample program](https://github.com/haniibrahim/f90getopt/wiki/Full-working-example).
+Enough history. To get started I recommend the wiki-pages [Get started](https://github.com/haniibrahim/f90getopt/wiki/Get-Started) or if you in a hurry just refer the full working and documented  [sample program](https://github.com/haniibrahim/f90getopt/wiki/Full-working-example).
 
 Have fun.
