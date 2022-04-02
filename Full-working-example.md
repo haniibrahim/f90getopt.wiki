@@ -52,3 +52,11 @@ program f90getopt_sample
 
 end program f90getopt_sample
 ```
+
+You can run it by e.g.: 
+* ./f90getopt_sample --alpha -b 3.14
+* ./f90getopt_sample --alpha -beta=3.14
+* ./f90getopt_sample -ab 3.14
+* ./f90getopt_samples -b "Title"
+* ./f90getopt_samples -ah
+* ./f90getopt_sample -h
