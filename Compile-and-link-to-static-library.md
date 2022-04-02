@@ -25,7 +25,7 @@ On Windows go to the appropriate directory of your compiler-system. MinGW and Cy
 
 ## Compile a program with the library
 
-To compile and link the sample program with the library can be done on Unixes with:
+To compile and link the [sample program](https://github.com/haniibrahim/f90getopt/wiki/Full-working-example) with the library can be done on Unixes with:
 
 ```
 gfortran -o f90getopt_sample f90getopt_sample.f90 -I/usr/local/include -lf90getopt
