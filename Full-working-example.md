@@ -1,6 +1,6 @@
 The following full working example program make use of long and short options and is well documented. 
 
-```
+```fortran
 program f90getopt_sample
     ! Sample program for f90getopt function
 
