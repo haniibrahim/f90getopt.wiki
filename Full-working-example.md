@@ -1,5 +1,7 @@
 The following full working example program make use of long and short options and is well documented. 
 
+## Code
+
 ```f90
 program f90getopt_sample
     ! Sample program for f90getopt function
@@ -52,6 +54,20 @@ program f90getopt_sample
 
 end program f90getopt_sample
 ```
+
+## Compile
+
+Put `f90getopt.f90` and your sample program from above (let's say `f90getopt_sample.f90`) in the same directory and change to this directory with the `cd` command in the terminal (or Windows command prompt). Then type:
+
+```
+gfortran f90getopt.F90 f90getopt_sample.f90 -o f90getopt_sample
+```
+
+(you can omit `.exe` in `-o f90getopt_sample` on Windows)
+
+to compile it.
+
+## Run
 
 You can run it by e.g.: 
 * `./f90getopt_sample --alpha -b 3.14`
