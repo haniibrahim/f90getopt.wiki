@@ -55,7 +55,7 @@ program f90getopt_sample
 end program f90getopt_sample
 ```
 
-## Compile
+## Build
 
 Put `f90getopt.f90` and your sample program from above (let's say `f90getopt_sample.f90`) in the same directory and change to this directory with the `cd` command in the terminal (or Windows command prompt). Then type:
 
