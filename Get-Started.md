@@ -50,11 +50,9 @@ Your done.
 
 ### Sample program
 
-Full working sample program for short options
-
 ```f90
 program short_options
-    ! Sample program for f90getopt function
+    ! Full working sample program for short options
 
     use f90getopt
     implicit none
@@ -131,6 +129,46 @@ getopts("ab:h", opts)
 instead of `getopt("ab:h") for short options only.
 
 **IMPORTANT:** The short option names declared in `option_s` have to match the ones in the short option character array!
+
+### Sample program
+
+```f90
+program f90getopt_sample
+    ! Full working sample program for short and long options
+
+    use f90getopt
+    implicit none
+
+    ! START for longopts only (optional)
+    ! ----------------------------------
+    type(option_s) :: opts(3)
+    opts(1) = option_s("alpha", .false., "a")
+    opts(2) = option_s("beta",  .true.,  "b")
+    opts(3) = option_s("help",  .false., "h")
+
+    ! If no options were committed
+    ! ----------------------------
+    if (command_argument_count() .eq. 0) then
+      print*, "ERROR: Program has options: -a. --alpha -b x --beta=x --beta x"
+    end if
+
+
+    ! START Processing options
+    do
+        select case(getopt("ab:h", opts))
+            case(char(0)) ! When all options are processed
+                exit
+            case("a")
+                print*, "option alpha/a"
+            case("b")
+                print*, "option beta/b=",  trim(optarg)
+            case("h")
+                print*, "help-screen"
+        end select
+    end do
+
+end program f90getopt_sample
+```
 
 ## Further information
 
