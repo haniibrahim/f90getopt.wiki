@@ -13,7 +13,7 @@ program f90getopt_sample
     ! ----------------------------------
     ! option_s derived type:
     !   1st value = long option name (character array, max. 80)
-    !   2nd value = if option has value (boolean)
+    !   2nd value = if option has value (logical)
     !   3rd value = short option name (single character), same as in getopt()
     ! option_s is not needed if you just use short options
     type(option_s) :: opts(3)
