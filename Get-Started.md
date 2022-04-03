@@ -60,7 +60,7 @@ program short_options
     ! If no options were committed
     ! ----------------------------
     if (command_argument_count() .eq. 0) then
-      print*, "ERROR: Program has options: -a. --alpha -b x --beta=x --beta x"
+      print*, "ERROR: Program has options: -a -b x -h"
     end if
 
 
@@ -149,7 +149,7 @@ program f90getopt_sample
     ! If no options were committed
     ! ----------------------------
     if (command_argument_count() .eq. 0) then
-      print*, "ERROR: Program has options: -a. --alpha -b x --beta=x --beta x"
+      print*, "ERROR: Program has options: -a. --alpha -b x --beta=x --beta x -h --help"
     end if
 
 
