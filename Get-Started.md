@@ -90,14 +90,14 @@ You can run it by e.g.:
 
 ## Long options
 
-If you want to use long options, e.g. "--alpha" in your program you just have to add their declaration by the derived type array varariable `option_s` before you process the options one by one as done in the [short option](#Process-options) section. That means you programm is contructed in the following order:
+First, you cannot use long options without the short ones in *f90getopt*.
+
+But if you want to use long options (GNU-style), e.g. "--alpha" in your program additionally, you just have to add their declaration by the derived type array variable `option_s` **before** you process the options one by one as done in the [short option](#Process-options) section. That means you program is constructed in the following order:
 
 1. Add `use f90getopt` statement
 2. [Handle no options](#No-option)
 3. Declare `option_s` derived type array variable for long options (see below)
 4. [Process options](#Process-options) one by one in a do-loop with character function `getopt()`. **Important**: You have to add an additional argument to `getopt()' in comparison to the short option handling (see below). But everything else stay the same.
-
-> That means you cannot use long options without the short ones in *f90getopt*.
 
 ### Declaration of long-options
 
