@@ -14,6 +14,6 @@ I found the tiny and nice *f90getopt* module from Mark Gates, licensed under GPL
 
 Enough history. To get started I recommend the wiki-pages [Get started](https://github.com/haniibrahim/f90getopt/wiki/Get-Started) or if you in a hurry just refer the full working and documented  [sample program](https://github.com/haniibrahim/f90getopt/wiki/Full-working-example).
 
-If_f90getopt_ does not fit your needs you will find more alternatives at [Fortran Wiki](https://fortranwiki.org/fortran/show/Command-line+arguments).
+If _f90getopt_ does not fit your needs you will find more alternatives at [Fortran Wiki](https://fortranwiki.org/fortran/show/Command-line+arguments).
 
 Have fun.
