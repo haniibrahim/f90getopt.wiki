@@ -1,4 +1,4 @@
-In your project make use of *f90getopt* by adding `use f90getopt` in the head of your Fortran main file. Then decide if you want to use long options as "--alpha" (GNU style) or just short options as "-a" (POSIX style) or both.
+In your project make use of *f90getopt* by adding `use f90getopt` in the head of your Fortran main file. Then decide if you want to use long options as "--alpha" (GNU extension) or just short options as "-a" (POSIX-compliant) or both.
 
 ## Content
 
@@ -90,7 +90,7 @@ You can run it by e.g.:
 
 ## Long options
 
-First, you cannot use long options without the short ones in *f90getopt*.
+First, you cannot use long options GNU extension without the POSIX-compliant short ones in *f90getopt*. The GNU-style is just an extension of the POSIX standard.
 
 But if you want to use long options (GNU-style), e.g. "--alpha" in your program additionally, you just have to add their declaration by the derived type array variable `option_s` **before** you process the options one by one as done in the [short option](#Process-options) section. That means you program is constructed in the following order:
 
