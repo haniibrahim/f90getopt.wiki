@@ -8,4 +8,4 @@
 
 | **Name**  | **Kind** | **Type**     | **Size**          | **Description**                             | **Arguments** | **Description; Type and Size of Arguments**                                                                                                     |
 | --------- | -------- | ------------ | ----------------- | ------------------------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| isnum     | Function | Integer      | 1                 | Checks for numbers in "optarg"              | 1             | 1.) Argument string, e.g. "optarg": character(len=*)<br>ismum=0 => non-numeric<br>isnum=1 => integer<br>isnum>1 => real/double                  |
+| isnum     | Function | Integer      | 1                 | Checks for numbers in "optarg"<br>ismum=0 => non-numeric<br>isnum=1 => integer<br>isnum>1 => real/double | 1             | 1.) Argument string, e.g. "optarg": character(len=*)                  |
