@@ -5,6 +5,7 @@ The following full working example program make use of
 * converting argument character output to numbers
 * mandatory options
 * error handling
+* help and version output
 
 and is well documented. 
 
