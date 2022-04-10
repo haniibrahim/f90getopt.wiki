@@ -3,3 +3,9 @@
 | getopt()  | Function | Character    | 1                 | Returns short option character              | 1 or 2        | 1.) Short options string: character(80)<br>2.) Attributes on long options: derived type array “option\_s” (optional)                            |
 | option\_s | Array    | Derived Type | 1-dimensional (:) | Contains the 3 attributes of an long option | 3             | 1.) Long name of an option: character(80)<br>2.) Specication if an option has an argument: logical<br>3.) Short name of an option: character(1) |
 | optarg    | Variable | Character    | 80                | Contains the optional value of an option    | n/a           | n/a                                                                                                                                             |
+
+ **Utillity function**
+
+| **Name**  | **Kind** | **Type**     | **Size**          | **Description**                             | **Arguments** | **Description; Type and Size of Arguments**                                                                                                     |
+| --------- | -------- | ------------ | ----------------- | ------------------------------------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| isnum     | Function | Integer      | 1                 | Checks for numbers in "optarg"              | 1             | 1.) Argument string, e.g. "optarg": character(len=*)<br>ismum=0 => non-numeric<br>isnum=1 => integer<br>isnum>1 => real/double                  |
