@@ -4,6 +4,7 @@ In your project make use of *f90getopt* by adding `use f90getopt` in the head of
 
 * [Just short options](#Just-short-options)
 * [Long options](#Long-options)
+* [Conversion of optarg to a number](#Conversion-of-optarg-to-a-number)
 * [Further information](#Further-information)
 
 ## Just short options 
@@ -29,8 +30,7 @@ end if
 
 If you want to have 3 options in your program, e.g. "-a", "-b" and "-h" and you want to commit an argument to the option "-b" your character array is "ab:h". The argument of "-b" (or others) is stored in the global character variable `optarg`. It is not an array, it pulls the argument of an option one by one. You do not need to declare `optarg` in your program. It is provided by *f90getopt*'s module automatically.
 
-The maximum sizes of the short option character string is 80 characters as well as `optarg`. If you commit a number by `optarg` and you want to do some calculations with it, you need to convert it.
-
+The maximum sizes of the short option character string is 80 characters as well as `optarg`. 
 ```f90
 do
     select case(getopt("ab:h"))
@@ -168,6 +168,15 @@ program f90getopt_sample
     end do
 
 end program f90getopt_sample
+```
+## Conversion of optarg to a number
+
+If you commit a number by `optarg` and you want to do some calculations with it, you need to convert it by `read(optarg,*) x`. Where "x" is declared as the type you need, e.g.:
+
+```f90
+! Conversion of character variable "optarg" to double variable "x"
+double precision :: x
+read(optarg,*) x
 ```
 
 ## Further information
