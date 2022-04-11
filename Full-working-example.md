@@ -27,7 +27,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
 
     ! Local declarations
     implicit none
-    double precision :: m1, m2               ! Multiplier
+    double precision :: m1, m2               ! multiplier, multiplicand
     logical          :: a_present, b_present ! flags for mandatory options
 
     ! Declaration of longopts only (optional)
@@ -85,16 +85,16 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
                     stop
                 end if
             case("h") ! help output
-                write(*, '(/,(A/),/,5(A/),/,4(A/))')&
-                    "f90getopt_mult multiplies 2 numbers",&
-                    "Usage: f90getopt_mult [-hv] [-a X] [-b X]",&
+                write(*, '(6(A/),/,4(A/))')&
+                    "Usage: f90getopt_mult [options] ...",&
+                    "Options:",&
                     "  -h    --help      Print this help screen",&
                     "  -v    --version   Print version information",&
-                    "  -a X  --alpha=X   multiplier 1",&
-                    "  -b X  --beta =X   multiplier 2",&
+                    "  -a X  --alpha=X   Multiplier",&
+                    "  -b X  --beta=X    Multiplicand",&
                     "Examples:",&
                     "  f90getopt_mult -a 5.2 -b 8.9",&
-                    "  f90getopt_mult -alpha=5.2 -beta=8.9",&
+                    "  f90getopt_mult -alpha=5.2 -beta…=8.9",&
                     "  f90getopt_mult -vh"
             case("v") ! version output
                 write(*,*) "Version 1.0.0"
@@ -122,8 +122,6 @@ gfortran f90getopt.F90 f90getopt_mult.F90 -o f90getopt_mult
 ```
 
 You can omit `.exe` in `-o f90getopt_mult` on Windows. Please be advised that the capital F90 file extensions are important to use the pre-processor directives. 
-
-to compile it.
 
 ## Run
 
