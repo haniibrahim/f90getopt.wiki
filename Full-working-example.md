@@ -86,7 +86,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
                 end if
             case("h") ! help output
                 write(*, '(6(A/),/,4(A/))')&
-                    "Usage: f90getopt_mult [options] ...",&
+                    "Usage: f90getopt_mult [options] …",&
                     "Options:",&
                     "  -h    --help      Print this help screen",&
                     "  -v    --version   Print version information",&
@@ -94,7 +94,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
                     "  -b X  --beta=X    Multiplicand",&
                     "Examples:",&
                     "  f90getopt_mult -a 5.2 -b 8.9",&
-                    "  f90getopt_mult -alpha=5.2 -beta…=8.9",&
+                    "  f90getopt_mult -alpha=5.2 -beta=8.9",&
                     "  f90getopt_mult -vh"
             case("v") ! version output
                 write(*,*) "Version 1.0.0"
