@@ -74,6 +74,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
                     read(optarg,*) m1 ! Convert character string to double precision
                 else
                     write(stderr,*) "ERROR: Option -a or --alpha is not a number."
+                    stop
                 end if
             case("b") ! option -b --beta
                 b_present = .true. ! b is mandatory (if a is present)
@@ -81,6 +82,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
                     read(optarg,*) m2 ! Convert character string to double precision
                 else
                     write(stderr,*) "ERROR: Option -b or --beta is not a number."
+                    stop
                 end if
             case("h") ! help output
                 write(*, '(/,(A/),/,5(A/),/,4(A/))')&
