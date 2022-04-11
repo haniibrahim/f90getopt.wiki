@@ -69,14 +69,14 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
             case(char(0))
                 exit
             case("a") ! option -a --alpha
-                a_present = .true. ! a is mandatory
+                a_present = .true. ! a is mandatory (if b is present)
                 if (isnum(trim(optarg)) > 0) then ! Check for number in "optarg"
                     read(optarg,*) m1 ! Convert character string to double precision
                 else
                     write(stderr,*) "ERROR: Option -a or --alpha is not a number."
                 end if
             case("b") ! option -b --beta
-                b_present = .true. ! b is mandatory
+                b_present = .true. ! b is mandatory (if a is present)
                 if (isnum(trim(optarg)) > 0) then ! Check for number in "optarg"
                     read(optarg,*) m2 ! Convert character string to double precision
                 else
@@ -100,7 +100,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
     end do
 
     ! Processing and output of the data and result
-    if (a_present .and. b_present) then
+    if (a_present .and. b_present) then ! both mandatory options are present
         write(*,*) "Result of ", m1, " * ", m2, "=", m1 * m2
     else if (a_present .and. (.not. b_present)) then
         write(stderr,*) "ERROR: Options -b (--beta) with argument is missing"
