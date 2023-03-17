@@ -29,6 +29,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
     implicit none
     double precision :: m1, m2               ! multiplier, multiplicand
     logical          :: a_present, b_present ! flags for mandatory options
+    character(len=1) :: short                ! getopt short variable
 
     ! Declaration of longopts only (optional)
     ! ----------------------------------
@@ -48,6 +49,7 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
     m2        = 0d0
     a_present = .false.
     b_present = .false.
+    short     = ""
 
 
     ! If no options were committed
@@ -65,7 +67,8 @@ use, intrinsic :: iso_fortran_env, only : stderr=>error_unit
     !             ":" after a character says that this option requires a value
     !  - opts   = longopts, if specified in option_s (optional)
     do
-        select case(getopt("a:b:hv", opts))
+        short = getopt("a:b:hv", opts) ! Separate variable for Intel Fortran compatibility
+        select case(short)
             case(char(0))
                 exit
             case("a") ! option -a --alpha
