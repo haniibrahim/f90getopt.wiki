@@ -71,7 +71,7 @@ program short_options
     ! ------------------------
     do
         short = getopt("ab:h") ! Separate variable for ifort compatibility
-        select case(short))
+        select case(short)
             case(char(0))
                 exit
             case("a")
