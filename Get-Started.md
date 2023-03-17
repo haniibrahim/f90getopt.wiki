@@ -33,7 +33,8 @@ If you want to have 3 options in your program, e.g. "-a", "-b" and "-h" and you 
 The maximum sizes of the short option character string is 80 characters as well as `optarg`. 
 ```f90
 do
-    select case(getopt("ab:h"))
+    short = getopt("ab:h") ! Separate variable for ifort compatibility
+    select case(short)
         case(char(0)) ! if no arguments are left
             exit
         case("a")
@@ -57,6 +58,8 @@ program short_options
     use f90getopt
     implicit none
 
+    character(len=1) :: short ! getopt short variable
+
     ! If no options were committed
     ! ----------------------------
     if (command_argument_count() .eq. 0) then
@@ -67,7 +70,8 @@ program short_options
     ! START Processing options
     ! ------------------------
     do
-        select case(getopt("ab:h", opts))
+        short = getopt("ab:h") ! Separate variable for ifort compatibility
+        select case(short))
             case(char(0))
                 exit
             case("a")
