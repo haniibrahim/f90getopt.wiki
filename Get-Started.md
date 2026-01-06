@@ -183,7 +183,7 @@ program longopt1
 end program
 ```
 
-If you want to use a **long option without a short equivalent** a new variable is introduced: `optlongind`. You have to update the upper example. To check for *option duplicates* we use here the subroutine `check_duplicates()`. This is optional but make the program more robust. Refer the comments.
+If you want to use a **long option without a short equivalent** a new variable is introduced: `optlongind`. You have to update the upper example. To check for **option duplicates** we use here the subroutine `check_duplicates()`. This is optional but make the program more robust. Refer the comments.
 
 ```
 program longopt2
