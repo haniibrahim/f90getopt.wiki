@@ -38,7 +38,7 @@ program f90getopt_mult
    ! ----------------------------------
    ! - optshort  = character array of short option characters without a space
    !              colon ":" after a character says that this option requires an argument
-   character(len=*),parameter :: optshort = "a:b:hv"
+   character(len=*),parameter :: optshort = "a:b:h"
 
    ! Declaration of longopts
    ! ----------------------------------
