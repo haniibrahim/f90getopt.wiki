@@ -150,4 +150,4 @@ You can run it by e.g.:
 * `./f90getopt_mult -a 5.2 -b 8.9`
 * `./f90getopt_mult -alpha=5.2 -beta=8.9`
 * `./f90getopt_mult -h`
-* `./f90getopt_mult --version
+* `./f90getopt_mult --version`
